@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip3 list:*)",
+      "Bash(python3:*)",
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "Bash(ls -t /Users/joshua/.claude/projects/-Users-joshua-Claude-Code-CameraHA/*.jsonl)"
+    ]
+  }
+}
